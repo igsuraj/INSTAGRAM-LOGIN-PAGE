@@ -59,7 +59,7 @@ function Login() {
             <Form className="form">
               <div className="form_input" onChange={getUserInfo}>
                 <Field name="email" type="text" placeholder="" required />
-                <label>Telefone, nome de usuário ou email</label>
+                <label>Phone number, username or email address</label>
               </div>
 
               <div className="form_input" onChange={getUserPassword}>
@@ -69,43 +69,43 @@ function Login() {
                   placeholder=""
                   required
                 />
-                <label>Senha</label>
+                <label>Password</label>
               </div>
 
               <button type="submit" className={style} id="loggin-button">
-                Entrar
+                Log in
               </button>
             </Form>
           </Formik>
         </div>
         <div className="form_hr_container">
           <hr className="form_hr" />
-          <p className="form_or">OU</p>
+          <p className="form_or">OR</p>
           <hr className="form_hr" />
         </div>
         <div className="form_facebook">
           <button className="form_facebook_button">
             <img width="18px" src={image_facebook} />
           </button>
-          <p>Entrar com o Facebook</p>
+          <p>Log in with facebook </p>
         </div>
         <a className="form_recover_password" href="#">
-          Esqueceu a senha?
+          forgotten your password?
         </a>
       </div>
       <div className="form_create_account">
         <p>
-          Não tem uma conta?
+          Don't have an account?
           <a
             className="form_signup"
             href="https://www.instagram.com/accounts/emailsignup/"
           >
-            ﾠCadastre-se
+            ﾠSign up
           </a>
         </p>
       </div>
       <div className="form_apps_container">
-        <p>Obtenha o aplicativo.</p>
+        <p>Get the app.</p>
         <div className="form_apps">
           <img className="form_apps_googleplay" src={image_googleplay} />
           <img className="form_apps_microsoft" src={image_microsoft} />
